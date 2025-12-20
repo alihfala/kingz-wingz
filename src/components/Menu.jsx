@@ -8,7 +8,6 @@ const Menu = () => {
     { name: 'Ranch', spicy: false },
     { name: 'Honey Mustard', spicy: false },
     { name: 'Dynamite', spicy: true },
-    { name: 'Sweet Chili', spicy: false }
   ]
 
   return (
@@ -26,12 +25,12 @@ const Menu = () => {
           <div className="contact-info">
             <span className="phone-icon">📞</span>
             <a 
-              href="https://wa.me/96171582969" 
+              href="https://wa.me/96179001825" 
               className="phone-number"
               target="_blank"
               rel="noopener noreferrer"
             >
-              +961 71 582 969
+              +961 79 001 825
             </a>
           </div>
         </div>
