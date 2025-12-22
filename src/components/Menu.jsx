@@ -54,7 +54,7 @@ const Menu = () => {
               <div className="open-wings-content">
                 <div className="open-wings-info">
                   <p className="open-wings-description">
-                    Open Wings + Fries + Drink
+                    Open Wings + Drink
                   </p>
                   <p className="open-wings-available">
                     Available every day!
@@ -93,11 +93,11 @@ const Menu = () => {
             <div className="menu-items">
               <div className="menu-item">
                 <span className="item-name">6 Piece Wings</span>
-                <span className="item-price">$3</span>
+                <span className="item-price">$4</span>
               </div>
               <div className="menu-item">
                 <span className="item-name">10 Piece Wings</span>
-                <span className="item-price">$6</span>
+                <span className="item-price">$7</span>
               </div>
               <div className="menu-item">
                 <span className="item-name">20 Piece Wings</span>
@@ -149,13 +149,6 @@ const Menu = () => {
                   <span className="item-description">10 piece wings with golden fries</span>
                 </div>
                 <span className="item-price">$8</span>
-              </div>
-              <div className="menu-item combo-highlighted">
-                <div className="combo-details">
-                  <span className="item-name">Open Wings Combo</span>
-                  <span className="item-description">Open wings + fries + drink</span>
-                </div>
-                <span className="item-price">$10</span>
               </div>
             </div>
           </div>
