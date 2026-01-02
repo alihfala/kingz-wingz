@@ -62,7 +62,7 @@ const Menu = () => {
                 </div>
 
                 <div className="open-wings-price-container">
-                  <span className="open-wings-price">$10</span>
+                  <span className="open-wings-price">$12</span>
                 </div>
               </div>
             </div>
